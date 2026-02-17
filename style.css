@@ -1,0 +1,327 @@
+*{
+margin: 0;
+padding: 0;
+}
+
+#HOME {
+    background-image:url(https://wallpaperaccess.com/full/5651980.jpg);
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+  .nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-left: -20px;
+    margin-right: -20px;
+
+}
+.logo{
+    height: 100px;
+    width:100px;
+    margin-left: 20px;
+}
+ ul  li {
+    display: inline-block;
+    list-style: none;
+    padding: 10px 16px;
+
+}
+ul a{
+    text-decoration: none;
+    color: orangered;
+    font-weight: bolder;
+    font-style: italic;
+}
+ul li a:hover{
+    color:black;
+   text-decoration: wavy;
+}
+.info{
+    margin-top: 7%;
+    margin-left: 7%;
+    line-height: 1.6;
+
+}
+span{
+    color: orangered;
+}
+.info a{
+    text-decoration: none;
+    color: white;
+    background-color:orangered;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 20px 0;
+    display: inline-block;
+    transition: 4s ease;
+    
+}
+.info a:hover{
+    background-color: black;
+}
+
+h1{
+    font-size: 65px;
+}
+h3{
+    font-weight: bold;
+    font-size: 18px;
+}
+.photo {
+    height: 60%;
+    width: 30%;
+   right: 100px;
+   position: absolute;
+  bottom: 0;
+}
+ .photo img{
+    height:140%;
+    transform: translate(-55%);
+    transition: left 2s ease;
+    bottom: 0;
+    left: 40%;
+    position: absolute;
+} 
+.photo:hover .girl{
+    left:55%
+}
+.icon a{
+    text-decoration: none;
+    font-size: 30pxx;
+    margin: 20px;
+    color:black;
+}
+.icon {
+    margin-left: 7%;
+    right: -16px;
+    font-size: 25px;
+    transition: 4s ease;
+}
+
+.icon a:hover{
+    color:orangered;
+
+    
+}
+#ABOUTME{
+    
+    background-image: url(https://wallpaperaccess.com/full/5651999.jpg);
+    height: 100vh;
+    width: 100%;
+     background-position: center;
+    background-size: cover;
+    position:relative;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+.about{
+    position: absolute;
+    margin-top: 9%;
+    margin-left: 7%;
+    lighting-color: 1.2;
+    word-spacing: 2px;
+    font-weight: bold;
+}
+.about h3{
+    font-size: 20px;
+
+}
+.about a{
+    
+    padding: 10px;
+    text-decoration: none;
+    color:white;
+    border-radius: 5px;
+    background-color:orangered;
+    transition: 4s ease;
+
+}
+.about a:hover{
+    background-color: black;
+
+}
+.dp img{
+    height: 60%;
+    width: 30%;
+    right: 100px;
+    position: absolute;
+    bottom: 120px;
+ box-shadow: 7px 3px 139px 22px rgba(237,128,19,0.78);
+-webkit-box-shadow: 7px 3px 139px 22px rgba(237,128,19,0.78);
+-moz-box-shadow: 7px 3px 139px 22px rgba(237,128,19,0.78);
+
+
+
+}
+.p1{
+    border: 3px solid orangered;
+    border-radius: 190px;
+   
+}
+#SERVICES{
+    background-image: url(https://www.abhsoftware.com/images/slider/slider-1/slide-1-bg.jpg);
+    height: 100vh;
+    width: 100%;
+     background-position: center;
+    background-size: cover;
+    position:relative;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+#SERVICES h1{
+    text-align: center;
+
+}
+.box{
+    margin-top:25px;
+    position: relative;
+    height: 70vh;
+    width: 100%;
+    display:flex;
+    justify-content:space-evenly;
+    align-items: center;
+
+}
+
+.card{
+    background-color: orangered;
+    border-radius: 15px;
+    height:100%;
+    width:30%;
+    margin: 10px;
+    color:white;
+    box-shadow: -28px -26px 24px 3px rgba(0,0,0,0.76);
+-webkit-box-shadow: -28px -26px 24px 3px rgba(0,0,0,0.76);
+-moz-box-shadow: -28px -26px 24px 3px rgba(0,0,0,0.76);
+
+}
+.card i{
+    font-size: 30px;
+    margin-top: 30px;
+    text-align: center;
+    color: black;
+    margin-left: 45%;
+
+}
+.card h3{
+    font-size: 25px;
+    text-align: center;
+    margin-top: 10px;
+
+}
+.card p{
+ text-align: center;
+margin: 10px;
+padding: 10px;
+}
+.card a{
+    text-decoration: none;
+    text-align: center;
+    margin-left: 37%;
+    color:white;
+    background-color:rgb(39, 38, 38);
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 80%;
+    transition: 4s ease;
+}
+    
+.card a:hover{
+    background-color: aquamarine;
+}
+#CANTACT{
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20200604/pngtree-abstract-polygonal-space-low-poly-dark-background-with-connecting-dots-and-image_337932.jpg);
+    height: 100vh;
+    width: 100%;
+     background-position: center;
+    background-size: cover;
+    position:relative;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#CANTACT h1{
+    
+    text-align: center;
+}
+form{
+  height:70vh;
+  width:40%;
+  border: 5px solid orangered;
+  margin-left: 30%;
+  padding: 20px;
+  margin-top: 10px;
+
+}
+.doc{
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap:20px;
+    
+
+}
+input[type=text],input[type=tel],input[type=email],input[type=password]{
+    padding: 10px;
+    height: 20px;
+    color: black;
+    border: 3px solid rgb(65, 64, 64);
+    border-radius: 3px;
+    font-size: 15px;
+
+}
+textarea{
+    width: 100%;
+    height: 40%;
+    margin-top: 6%;  
+    border: solid 3px rgb(56, 55, 55);
+    border-radius: 3px;
+    font-size: 15px;
+    text-align: center;
+}
+button{
+    margin-left: 40%;
+    padding: 15px;
+    background-color: orangered;
+    border-radius: 5px ;
+    margin-top: 16px;
+    transition: 4s ease;
+    color:white;
+}
+button:hover{
+    background-color: black;
+}
+h1{
+    opacity: 1;
+    transform: translateY(30px);
+    animation: fadeslide 2s ease infinite;
+
+    }
+@keyframes fadeslide{
+    to{
+        opasity:1;
+        transform: translateY(0);
+    }
+}
+
+footer{
+    background-color:orangered;
+    height:60px;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    color: aliceblue;
+
+}
+ h6{
+ font-size: 20px;
+ text-align: center;
+ padding-top: 20px;
+}
+
